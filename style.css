@@ -5,7 +5,42 @@
     font-family: "Open Sans";
 }
 
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    padding: 20px;
+}
+
 .editable {
-    max-width: 500px;
-    font-size: 30px;
+    min-width: 500px;
+    min-height: 150px;
+    font-size: 20px;
+    border: 1px solid #000;
+    border-radius: 10px;
+    margin-top: 15px;
+    padding: 10px 20px;
+}
+
+a {
+    font-size: 25px;
+    text-decoration: none;
+    border: 2px solid #6d6d6d;
+    padding: 0 10px;
+    border-radius: 5px;
+    color: #000;
+    transition: all 0.3s ease;
+}
+
+a.active {
+    background-color: #6d6d6d;
+    color: #fff;
+}
+
+.sDiv {
+    display: flex;
+    gap: 20px;
+    align-items: center;
 }

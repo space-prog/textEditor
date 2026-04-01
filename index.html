@@ -14,10 +14,17 @@
 </head>
 
 <body>
-    <div>
-        <a href="#" class="settings" data-type="bold">Bold</a>
-        <a href="#" class="settings" data-type="italic">Cursive</a>
-        <a href="#" class="settings" data-type="line-throw">Underline</a>
+    <div class="sDiv">
+        <a href="#" id="bold" class="settings" data-type="bold"><b>B</b></a>
+        <a href="#" id="italic" class="settings" data-type="italic"><i>I</i></a>
+        <a href="#" id="underline" class="settings" data-type="underline"><u>U</u></a>
+        <input type="color" id="color">
+        <select id="fontSize">
+            <option value="1">Дуже маленький</option>
+            <option value="3" selected>Стандартний</option>
+            <option value="5">Великий</option>
+            <option value="7">Величезний</option>
+        </select>
     </div>
     <div class="editable" contenteditable="true">
         jhsdhf
