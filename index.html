@@ -18,13 +18,48 @@
         <a href="#" id="bold" class="settings" data-type="bold"><b>B</b></a>
         <a href="#" id="italic" class="settings" data-type="italic"><i>I</i></a>
         <a href="#" id="underline" class="settings" data-type="underline"><u>U</u></a>
+        <a href="#" id="strikeThrough" class="settings" data-type="strikeThrough"><s>A</s></a>
         <input type="color" id="color">
         <select id="fontSize">
-            <option value="1">Дуже маленький</option>
-            <option value="3" selected>Стандартний</option>
-            <option value="5">Великий</option>
-            <option value="7">Величезний</option>
+            <option value="1">10px</option>
+            <option value="3" selected>16px</option>
+            <option value="5">24px</option>
+            <option value="7">48px</option>
         </select>
+        <div class="justifyBlock">
+            <label class="inputLabel">
+                <input type="radio" name="sizeH" id="sizeH1" class="settings" value="H1">
+                <span><img src="img/h1.svg" alt=""></span>
+            </label>
+            <label class="inputLabel">
+                <input type="radio" name="sizeH" id="sizeH6" class="settings" value="H6">
+                <span><img src="img/h6.svg" alt=""></span>
+            </label>
+            <label class="inputLabel">
+                <input type="radio" name="justifyText" id="center" class="settings" data-type="justifyLeft">
+                <span><img src="img/left.svg" alt=""></span>
+            </label>
+            <label class="inputLabel">
+                <input type="radio" name="justifyText" id="left" class="settings" data-type="justifyCenter">
+                <span><img src="img/center.svg" alt=""></span>
+            </label>
+            <label class="inputLabel">
+                <input type="radio" name="justifyText" id="right" class="settings" data-type="justifyRight">
+                <span><img src="img/right.svg" alt=""></span>
+            </label>
+            <label class="inputLabel">
+                <input type="radio" name="list" id="Ordered" class="settings" data-type="insertOrderedList">
+                <span><img src="img/ordered.svg" alt=""></span>
+            </label>
+            <label class="inputLabel">
+                <input type="radio" name="list" id="Unordered" class="settings" data-type="insertUnorderedList">
+                <span><img src="img/unordered.svg" alt=""></span>
+            </label>
+            <!-- <a href="#" id="ordered" class="settings" data-type="insertOrderedList">Ordered list</a>
+            <a href="#" id="unordered" class="settings" data-type="insertUnorderedList">Unordered list</a> -->
+        </div>
+
+        <a href="#" id="removeFormat" class="settings" data-type="removeFormat">Reset</a>
     </div>
     <div class="editable" contenteditable="true">
         jhsdhf

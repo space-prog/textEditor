@@ -26,6 +26,19 @@ settings.forEach(button => {
     };
 });
 
+let checkbox = document.querySelectorAll(".checkbox");
+
+checkbox.forEach(item => {
+    item.onchange = (e) => {
+        if(item.checked) {
+            let tag = `<${item.value}>`;
+            
+            console.log(tag)
+            document.execCommand("formatBlock", false, tag)
+        }
+    }
+})
+
 color.oninput = () => {
     document.execCommand("foreColor", false, color.value);
 }
@@ -33,3 +46,4 @@ color.oninput = () => {
 fontSize.onchange = () => {
     document.execCommand("fontSize", false, fontSize.value);
 };
+
